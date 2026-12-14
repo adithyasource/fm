@@ -1,7 +1,12 @@
 {
-	"pack": {
-		"pack_format": 15,
-		"description": "fog machine (adithya.zip)",
-		"supported_formats": [15, 63]
-	}
+  "pack": {
+    "description": "fog machine (adithya.zip)",
+    "min_format": [97, 0],
+    "max_format": [97, 999]
+  },
+  "sodium": {
+    "ignored_shaders": [
+      "fog.glsl"
+    ]
+  }
 }

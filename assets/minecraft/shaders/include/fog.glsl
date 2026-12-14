@@ -1,4 +1,5 @@
-#version 150
+#ifndef MINECRAFT_FOG_GLSL
+#define MINECRAFT_FOG_GLSL
 
 layout(std140) uniform Fog {
     vec4 FogColor;
@@ -41,3 +42,5 @@ vec4 apply_fog(vec4 inColor, float sphericalVertexDistance, float cylindricalVer
     float fogValue = total_fog_value(sphericalVertexDistance, cylindricalVertexDistance, environmentalStart, environmantalEnd, renderDistanceStart, renderDistanceEnd);
     return vec4(mix(inColor.rgb, fogColor.rgb, fogValue * fogColor.a), inColor.a);
 }
+
+#endif
