@@ -3,14 +3,14 @@
 <table>
     <tbody>
         <tr>
-            <td><a href="https://github.com/adithyasource/fm/releases"> download</a></td>
+            <td><a href="https://modrinth.com/resourcepack/fm-fog-machine"> download</a></td>
             <td>better fog resource pack for minecraft</td>
-            <td><i>(fm stands for fog machine btw!)</i></td>
+            <td><i>abbr.</i> fog machine</td>
         </tr>
     </tbody>
 </table>
 
-> note - different render distances have different effects on the fog, so you'll have to dial in the look using that
+> works on 26.3+ vanilla / sodium
 
 <table>
     <tbody>
@@ -24,6 +24,14 @@
         </tr>
     </tbody>
 </table>
+
+## install instructions
+you can install it with [modrinth](https://modrinth.com/resourcepack/fm-fog-machine) or manually:
+- download the zip and
+- windows: hit ```win+r``` and paste in ```%appdata%\.minecraft\resourcepacks\``` to navigate to that folder and place it there
+- macos: place it in ```~/Library/Application Support/minecraft/resourcepacks```
+
+if you're using a different installer, then follow their instructions for installing resource packs
 
 ## feedback
 
